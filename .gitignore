@@ -1,0 +1,9 @@
+*.log
+*.zip
+*.dmg
+*.img
+*.iso
+.DS_Store
+*backup*
+oldConfig.plist
+config-before-*.plist
