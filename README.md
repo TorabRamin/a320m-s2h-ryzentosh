@@ -4,13 +4,13 @@
 
 ![macOS Ventura 13](https://img.shields.io/badge/macOS-Ventura%2013-6d4aff?style=flat-square) ![macOS Sequoia 15](https://img.shields.io/badge/macOS-Sequoia%2015-26734d?style=flat-square) ![Bootloader: OpenCore](https://img.shields.io/badge/Bootloader-OpenCore-007f91?style=flat-square) ![Status: Not boot-tested](https://img.shields.io/badge/Status-Not%20boot--tested-a66300?style=flat-square)
 
-[Ventura EFI](EFI) · [Sequoia EFI](Sequoia/EFI) · [⬇️ Download ZIP](https://github.com/TorabRamin/a320m-s2h-ryzentosh/archive/refs/heads/main.zip) · [📘 Dortania guide](https://dortania.github.io/OpenCore-Install-Guide/)
+[Ventura EFI](Ventura/EFI) · [Sequoia EFI](Sequoia/EFI) · [⬇️ Download ZIP](https://github.com/TorabRamin/a320m-s2h-ryzentosh/archive/refs/heads/main.zip) · [📘 Dortania guide](https://dortania.github.io/OpenCore-Install-Guide/)
 
 ## 📦 Choose an EFI
 
 | macOS | Folder | Source |
 |---|---|---|
-| Ventura 13 (Darwin 22) | [EFI](EFI) | Ventura installer template |
+| Ventura 13 (Darwin 22) | [Ventura/EFI](Ventura/EFI) | Ventura installer template |
 | Sequoia 15 (Darwin 24) | [Sequoia/EFI](Sequoia/EFI) | Exported from the USB-connected Samsung 870 EVO running Sequoia on this machine |
 
 The ZIP includes both builds. Copy only the `EFI` folder for your macOS version; don't merge them. Neither includes a macOS installer.
